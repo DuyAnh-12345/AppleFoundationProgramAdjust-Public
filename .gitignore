@@ -1,0 +1,11 @@
+# User-specific Xcode state (window layout, schemes, breakpoints)
+xcuserdata/
+
+# Build output
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Local Firebase project configuration
+GoogleService-Info.plist
